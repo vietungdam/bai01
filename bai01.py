@@ -1,0 +1,8 @@
+print("He thong tiep nhan benh nhan")
+name_patient = input("Nhap ten benh nhan: ")
+age = int(input("Moi ban nhap tuoi: "))
+symptom = input("Moi ban nhap trieu chung benh: ")
+print("Phieu kham benh")
+print("Ho ten benh nhan: ", name_patient)
+print("tuoi: ", age)
+print("trieu chung: ", symptom)
